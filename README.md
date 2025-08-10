@@ -13,7 +13,7 @@ Includes following libraries:
 - ngx-bootstrap
 - lodash
 - axios
-- 
+- ng-select
 
 ## Development server
 
